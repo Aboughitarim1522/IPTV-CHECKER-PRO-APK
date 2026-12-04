@@ -1,0 +1,14 @@
+IPTV CHECKER PRO - projet Android
+
+Le fichier main.py est votre application Kivy d'origine.
+Le fichier buildozer.spec configure la compilation Android et l'autorisation INTERNET.
+Le workflow .github/workflows/build-apk.yml permet de compiler l'APK sur GitHub Actions.
+
+Pour obtenir l'APK :
+1. Décompressez ce projet dans un dépôt GitHub.
+2. Ouvrez l'onglet Actions du dépôt.
+3. Lancez « Build IPTV CHECKER PRO APK » avec Run workflow.
+4. À la fin, ouvrez l'exécution terminée et téléchargez l'artefact « IPTV-CHECKER-PRO-APK ».
+5. Décompressez l'artefact puis installez le fichier .apk sur Android.
+
+La compilation Android n'a pas été exécutée dans cet environnement : aucun APK compilé n'est inclus.
